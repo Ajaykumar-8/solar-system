@@ -1,0 +1,87 @@
+/* Page setup */
+html, body {
+    margin: 0;
+    height: 100%;
+    background: black;
+    overflow: hidden;
+}
+
+/* Main container */
+#solar-system {
+    position: relative;
+    width: 100vmin;
+    height: 100vmin;
+    margin: auto;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Sun */
+#sun {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 8%;
+    height: 8%;
+    background: radial-gradient(circle, yellow, orange, red);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 50px orange;
+}
+
+/* Orbit base */
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.2);
+    transform: translate(-50%, -50%);
+}
+
+/* Planet base */
+.planet {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+}
+
+/* Orbit sizes */
+#mercury-orbit { width: 15%; height: 15%; animation: spin 4s linear infinite; }
+#venus-orbit   { width: 25%; height: 25%; animation: spin 7s linear infinite; }
+#earth-orbit   { width: 35%; height: 35%; animation: spin 10s linear infinite; }
+#mars-orbit    { width: 45%; height: 45%; animation: spin 14s linear infinite; }
+#jupiter-orbit { width: 60%; height: 60%; animation: spin 18s linear infinite; }
+#saturn-orbit  { width: 70%; height: 70%; animation: spin 22s linear infinite; }
+#uranus-orbit  { width: 80%; height: 80%; animation: spin 26s linear infinite; }
+#neptune-orbit { width: 90%; height: 90%; animation: spin 30s linear infinite; }
+
+/* Moon orbit */
+#moon-orbit {
+    width: 20%;
+    height: 20%;
+    animation: spin 3s linear infinite;
+}
+
+/* Planet sizes + colors */
+#mercury { width: 4%; height: 4%; background: gray; }
+#venus   { width: 5%; height: 5%; background: orange; }
+#earth   { width: 5.5%; height: 5.5%; background: blue; }
+#mars    { width: 4.5%; height: 4.5%; background: red; }
+#jupiter { width: 7%; height: 7%; background: #d2b48c; }
+#saturn  { width: 6.5%; height: 6.5%; background: gold; }
+#uranus  { width: 5.5%; height: 5.5%; background: lightblue; }
+#neptune { width: 5%; height: 5%; background: blue; }
+#moon    { width: 2%; height: 2%; background: white; }
+
+/* Animation */
+@keyframes spin {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
